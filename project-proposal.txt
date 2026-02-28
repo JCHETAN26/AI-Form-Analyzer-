@@ -1,0 +1,48 @@
+1 Problem Statement
+Incorrect strength-training technique is a widespread issue that leads to preventable injuries, reduced training effectiveness, and long-term musculoskeletal complications. Many individuals train
+without professional supervision, relying on online tutorials or fitness applications that lack personalized assessment. While existing platforms can count repetitions or provide generic cues, they
+do not model the temporal structure and biomechanical quality of movement. As a result, unsafe
+patterns such as joint misalignment, excessive momentum, or rhythm breakdown frequently go
+undetected.
+Professional coaching remains the gold standard for evaluating exercise form, but it is expensive and not scalable. Current automated solutions typically analyze static frames or rely on coarse
+heuristics, failing to capture the dynamic and rhythmic nature of strength movements. We hypothesize that each exercise exhibits a characteristic temporal signature derived from joint trajectories
+over time, and that deviations from this signature correspond to inefficient or unsafe execution.
+This project proposes a data-driven system that models exercise motion as a multivariate temporal signal. By extracting structured joint trajectories from video and learning characteristic
+waveform embeddings, the system provides objective, scalable evaluation of exercise quality. Integration with a large language model (LLM) enables interpretable feedback grounded in motion
+dynamics, supporting safer and more effective training at scale.
+2 Data Sources and Processing
+To ensure generalization across subjects and environments, we utilize heterogeneous video sources,
+including the Qualcomm Exercise Video Dataset (QEVD) [1], the Fitness-AQA dataset [2], and
+curated in-the-wild exercise videos. These datasets provide diversity in camera angles, lighting
+conditions, exercise styles, and participant body types.
+Each video undergoes a standardized preprocessing pipeline. First, a person detector localizes the subject. Pose estimation (e.g., YOLO-based detection with MMPose and VideoPose3D
+refinement) extracts 2D joint keypoints for each frame. Videos are normalized to a fixed frame
+rate, and keypoints with confidence scores below a threshold are filtered to reduce noise. Joint
+coordinates are scale-normalized relative to body proportions to ensure invariance across subjects.
+The resulting output is a multivariate time series representing structured joint motion throughout
+the exercise
+3 Methodology
+We represent exercise execution as a temporal waveform rather than a sequence of independent images. For key joints involved in a movement (e.g., shoulder, elbow, hip), positional trajectories over
+time are treated as signals. These signals collectively form a multivariate motion wave capturing
+rhythm, coordination, and phase structure. To reduce jitter, Savitzky–Golay filtering is applied to
+smooth joint trajectories. First-order derivatives (velocity) and optionally higher-order derivatives
+(acceleration) are computed to enhance sensitivity to temporal deviations.
+The processed waveforms are encoded using a temporal sequence model (e.g., Temporal Convolutional Network or Transformer-based encoder). This encoder learns compact embeddings representing characteristic motion signatures for each exercise. Correct form exhibits consistent periodic
+structure and coordinated joint motion, whereas incorrect form introduces amplitude irregularities,
+timing distortions, or phase shifts between joints. The learned embedding therefore functions as a
+discriminative representation of movement quality.
+To enable interpretability, motion embeddings are projected into discrete tokens compatible
+with a pretrained LLM. This wave-to-token conversion allows the language model to reason over
+abstracted motion descriptors rather than raw frames. Given motion tokens and exercise context,
+the LLM is trained to classify execution quality and generate feedback describing deviations from
+expected waveform patterns. Training uses labeled examples of correct and incorrect form, and
+evaluation follows subject-independent splits to assess generalization performance.
+4 Project Management
+The project follows a milestone-driven development plan. Phase 1 delivers a minimum viable
+pipeline, including video scraping, pose extraction, signal smoothing, and baseline temporal modeling. Phase 2 integrates LLM-based feedback generation and validation with expert review using real
+gym recordings. Phase 3 focuses on end-to-end integration, optimization, and system stabilization.
+Key risks include data quality variability, performance sensitivity to noisy inputs, and limited computational resources. The project relies on labeled academic datasets (Fitness-AQA and
+QEVD) requiring cleaning, as well as web-scraped videos that introduce variability in camera
+trajectory and exercise frequency. Risk monitoring is based on extracted video quality, model performance metrics, and training time with resource usage. Mitigation strategies include pre-filtering
+low-quality videos, iterative model evaluation during training, and continuous monitoring of computational cost. When local hardware is insufficient, ASU SOL computing resources will be used
+to support timely and stable model training.
