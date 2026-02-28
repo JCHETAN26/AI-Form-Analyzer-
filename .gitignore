@@ -34,8 +34,15 @@ ENV/
 # Data and Outputs
 data/
 ohp_input/
-outputs/
 trial_data/
+outputs/*.mp4
+outputs/*.zip
+outputs/.DS_Store
+# Allow the core datasets but exclude others
+!outputs/*.json
+!outputs/*.jsonl
+!outputs/annotated/
+!outputs/annotation_summary.json
 *.mp4
 *.zip
 *.tar.gz

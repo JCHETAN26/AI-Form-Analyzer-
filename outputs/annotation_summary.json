@@ -1,0 +1,14 @@
+{
+  "processed": 225,
+  "skipped": 0,
+  "gemini_success": 225,
+  "gemini_failed": 0,
+  "dry_run": false,
+  "total_examples": 1125,
+  "split_files": {
+    "train": "outputs/train_wave_alpaca.json",
+    "val": "outputs/val_wave_alpaca.json",
+    "test": "outputs/test_wave_alpaca.json"
+  },
+  "model": "gemini-2.5-flash-lite"
+}

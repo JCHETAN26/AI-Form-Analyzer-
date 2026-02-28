@@ -686,9 +686,8 @@ def run(args):
 
         except Exception as e:
             import traceback
-            print(f"   [ERROR] {e}")
-            if args.verbose:
-                traceback.print_exc()
+            print(f"   [ERROR] Processing {vid_path.name}: {e}")
+            traceback.print_exc()
             errors += 1
 
     print("\n" + "=" * 60)

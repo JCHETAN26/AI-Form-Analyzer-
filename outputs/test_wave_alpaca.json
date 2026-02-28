@@ -1,0 +1,1052 @@
+[
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00001 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The BACK view for Overhead Press is not ideal for detailed form analysis, as it primarily shows symmetry and bar path from behind. The low \"Efficiency\" score (0.02) and high \"Positive work\" (57.9 J) relative to \"Negative work\" (56.9 J) suggest a significant amount of energy is being expended inefficiently, likely due to excessive compensatory movements or an unstable bar path not fully captured from this angle. The \"fair\" damping ratio (0.500) and high \"Transition\" smoothness (7.96) indicate a lack of crispness in the press, potentially hinting at a push-press or jerk-like motion rather than a strict overhead press, which is difficult to confirm without a side or front view.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00001 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nConcentric work: 57.9 J | Eccentric work: 56.9 J\nMechanical efficiency: 1.7% | Peak power: 150.7 W",
+    "output": "Mechanical efficiency of 1.7% is needs improvement. The athlete generated 57.9 J concentrically and absorbed 56.9 J eccentrically, peaking at 150.7 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00001 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDominant frequency: 0.423 Hz (slow tempo)\nOscillations: 2 | Wave count: 3",
+    "output": "The Overhead Press runs at 0.423 Hz (slow tempo). 3 movement phases were detected across 2 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00001 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00001 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nCamera: BACK",
+    "output": "## Overhead Press Form Report \u2014 Camera: BACK\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.02 |\n| Consistency| 0.92 |\n\n**Tempo:** 0.423 Hz (slow)\n**Efficiency:** 1.7% | **Peak Power:** 150.7 W\n\n**Assessment:** The BACK view for Overhead Press is not ideal for detailed form analysis, as it primarily shows symmetry and bar path from behind. The low \"Efficiency\" score (0.02) and high \"Positive work\" (57.9 J) relative to \"Negative work\" (56.9 J) suggest a significant amount of energy is being expended inefficiently, likely due to excessive compensatory movements or an unstable bar path not fully captured from this angle. The \"fair\" damping ratio (0.500) and high \"Transition\" smoothness (7.96) indicate a lack of crispness in the press, potentially hinting at a push-press or jerk-like motion rather than a strict overhead press, which is difficult to confirm without a side or front view.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00004 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The D grade and low efficiency (41.9%) suggest significant issues with the overhead press from the back view, despite a high control score. The long transition phases and low concentric velocity indicate a lack of power and potential for inefficient bar path, which is critical for overhead stability. From the back, we'd expect to see symmetrical shoulder and elbow drive; the low efficiency and smoothness metrics point to potential imbalances or a failure to fully engage the posterior chain and shoulders effectively.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00004 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nConcentric work: 91.4 J | Eccentric work: 129.7 J\nMechanical efficiency: 41.9% | Peak power: 764.1 W",
+    "output": "Mechanical efficiency of 41.9% is needs improvement. The athlete generated 91.4 J concentrically and absorbed 129.7 J eccentrically, peaking at 764.1 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00004 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDominant frequency: 0.203 Hz (slow tempo)\nOscillations: 7 | Wave count: 4",
+    "output": "The Overhead Press runs at 0.203 Hz (slow tempo). 4 movement phases were detected across 7 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00004 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00004 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nCamera: BACK",
+    "output": "## Overhead Press Form Report \u2014 Camera: BACK\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.42 |\n| Consistency| 0.78 |\n\n**Tempo:** 0.203 Hz (slow)\n**Efficiency:** 41.9% | **Peak Power:** 764.1 W\n\n**Assessment:** The D grade and low efficiency (41.9%) suggest significant issues with the overhead press from the back view, despite a high control score. The long transition phases and low concentric velocity indicate a lack of power and potential for inefficient bar path, which is critical for overhead stability. From the back, we'd expect to see symmetrical shoulder and elbow drive; the low efficiency and smoothness metrics point to potential imbalances or a failure to fully engage the posterior chain and shoulders effectively.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00005 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nWave quality grade: C | Overall score: 0.64\nError timestamps: none",
+    "output": "The BACK view for Overhead Press is limited for detailed analysis. The `arm_Trajectory` smoothness of 1.00 and consistency of 0.85 are good, indicating symmetrical arm movement. However, the low control (0.30) and mechanical efficiency (38.4%) suggest potential issues not fully captured by this view, such as incomplete lockout or bar path deviations. Further analysis from the FRONT or SIDE view is recommended to assess lockout and bar path accuracy.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00005 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nConcentric work: 68.8 J | Eccentric work: 95.3 J\nMechanical efficiency: 38.4% | Peak power: 603.1 W",
+    "output": "Mechanical efficiency of 38.4% is needs improvement. The athlete generated 68.8 J concentrically and absorbed 95.3 J eccentrically, peaking at 603.1 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00005 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDominant frequency: 0.500 Hz (medium tempo)\nOscillations: 3 | Wave count: 2",
+    "output": "The Overhead Press runs at 0.500 Hz (medium tempo). 2 movement phases were detected across 3 rep cycles. Controlled medium-tempo cadence \u2014 ideal for muscle activation and joint loading.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00005 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDamping ratio \u03b6: 0.000 | Control quality: fair\nControl score: 0.30 | Smoothness: 1.00",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.000). Control score: 0.30/1.00. Smoothness: 1.00/1.00. Recommend tempo training (3-1-3 cadence) to improve eccentric control.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00005 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nCamera: BACK",
+    "output": "## Overhead Press Form Report \u2014 Camera: BACK\n\n**Overall Grade: C** | Score: 0.64/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 1.00 |\n| Control    | 0.30 |\n| Efficiency | 0.38 |\n| Consistency| 0.85 |\n\n**Tempo:** 0.500 Hz (medium)\n**Efficiency:** 38.4% | **Peak Power:** 603.1 W\n\n**Assessment:** The BACK view for Overhead Press is limited for detailed analysis. The `arm_Trajectory` smoothness of 1.00 and consistency of 0.85 are good, indicating symmetrical arm movement. However, the low control (0.30) and mechanical efficiency (38.4%) suggest potential issues not fully captured by this view, such as incomplete lockout or bar path deviations. Further analysis from the FRONT or SIDE view is recommended to assess lockout and bar path accuracy.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00006 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nWave quality grade: C | Overall score: 0.57\nError timestamps: none",
+    "output": "The \"Control\" score of 0.30 and a damping ratio of 0.000 indicate significant issues with controlled movement during the overhead press from the back view. The low mechanical efficiency (4.3%) further suggests that a large portion of the effort is not contributing to the upward bar movement, likely due to compensatory motions or poor bar path, which are difficult to fully assess from this angle.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00006 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nConcentric work: 59.0 J | Eccentric work: 56.4 J\nMechanical efficiency: 4.3% | Peak power: 156.3 W",
+    "output": "Mechanical efficiency of 4.3% is needs improvement. The athlete generated 59.0 J concentrically and absorbed 56.4 J eccentrically, peaking at 156.3 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00006 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDominant frequency: 0.545 Hz (medium tempo)\nOscillations: 2 | Wave count: 2",
+    "output": "The Overhead Press runs at 0.545 Hz (medium tempo). 2 movement phases were detected across 2 rep cycles. Controlled medium-tempo cadence \u2014 ideal for muscle activation and joint loading.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00006 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDamping ratio \u03b6: 0.000 | Control quality: fair\nControl score: 0.30 | Smoothness: 1.00",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.000). Control score: 0.30/1.00. Smoothness: 1.00/1.00. Recommend tempo training (3-1-3 cadence) to improve eccentric control.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00006 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nCamera: BACK",
+    "output": "## Overhead Press Form Report \u2014 Camera: BACK\n\n**Overall Grade: C** | Score: 0.57/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 1.00 |\n| Control    | 0.30 |\n| Efficiency | 0.04 |\n| Consistency| 0.88 |\n\n**Tempo:** 0.545 Hz (medium)\n**Efficiency:** 4.3% | **Peak Power:** 156.3 W\n\n**Assessment:** The \"Control\" score of 0.30 and a damping ratio of 0.000 indicate significant issues with controlled movement during the overhead press from the back view. The low mechanical efficiency (4.3%) further suggests that a large portion of the effort is not contributing to the upward bar movement, likely due to compensatory motions or poor bar path, which are difficult to fully assess from this angle.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00008 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The \"arm_Trajectory\" from the back view primarily tracks the vertical movement of the elbows and wrists. A high \"Control\" score (1.00) and \"fair\" damping ratio (\u03b6 = 0.500) suggest the movement was generally well-managed. However, the low \"Efficiency\" (0.42) and high negative work indicate significant energy was absorbed rather than utilized for upward movement, potentially due to incomplete lockout or excessive deceleration at the top, which is not ideal for an overhead press.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00008 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nConcentric work: 91.4 J | Eccentric work: 129.7 J\nMechanical efficiency: 41.9% | Peak power: 764.1 W",
+    "output": "Mechanical efficiency of 41.9% is needs improvement. The athlete generated 91.4 J concentrically and absorbed 129.7 J eccentrically, peaking at 764.1 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00008 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDominant frequency: 0.203 Hz (slow tempo)\nOscillations: 7 | Wave count: 4",
+    "output": "The Overhead Press runs at 0.203 Hz (slow tempo). 4 movement phases were detected across 7 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00008 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00008 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nCamera: BACK",
+    "output": "## Overhead Press Form Report \u2014 Camera: BACK\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.42 |\n| Consistency| 0.78 |\n\n**Tempo:** 0.203 Hz (slow)\n**Efficiency:** 41.9% | **Peak Power:** 764.1 W\n\n**Assessment:** The \"arm_Trajectory\" from the back view primarily tracks the vertical movement of the elbows and wrists. A high \"Control\" score (1.00) and \"fair\" damping ratio (\u03b6 = 0.500) suggest the movement was generally well-managed. However, the low \"Efficiency\" (0.42) and high negative work indicate significant energy was absorbed rather than utilized for upward movement, potentially due to incomplete lockout or excessive deceleration at the top, which is not ideal for an overhead press.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00012 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The \"D\" grade and low smoothness/efficiency scores for the Overhead Press from the BACK view suggest significant form issues. While control is high, the high positive work and low mechanical efficiency indicate the lifter is likely using excessive momentum or compensatory movements, possibly a bar tilt or uneven drive, which are not ideal for building strength. The multiple, poorly defined eccentric segments further point to a lack of smooth, controlled lowering of the weight.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00012 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nConcentric work: 106.2 J | Eccentric work: 58.2 J\nMechanical efficiency: 45.2% | Peak power: 398.1 W",
+    "output": "Mechanical efficiency of 45.2% is needs improvement. The athlete generated 106.2 J concentrically and absorbed 58.2 J eccentrically, peaking at 398.1 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00012 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDominant frequency: 0.216 Hz (slow tempo)\nOscillations: 9 | Wave count: 5",
+    "output": "The Overhead Press runs at 0.216 Hz (slow tempo). 5 movement phases were detected across 9 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00012 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00012 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nCamera: BACK",
+    "output": "## Overhead Press Form Report \u2014 Camera: BACK\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.45 |\n| Consistency| 0.49 |\n\n**Tempo:** 0.216 Hz (slow)\n**Efficiency:** 45.2% | **Peak Power:** 398.1 W\n\n**Assessment:** The \"D\" grade and low smoothness/efficiency scores for the Overhead Press from the BACK view suggest significant form issues. While control is high, the high positive work and low mechanical efficiency indicate the lifter is likely using excessive momentum or compensatory movements, possibly a bar tilt or uneven drive, which are not ideal for building strength. The multiple, poorly defined eccentric segments further point to a lack of smooth, controlled lowering of the weight.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00014 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nWave quality grade: C | Overall score: 0.60\nError timestamps: none",
+    "output": "The provided metrics for the Overhead Press from the BACK view indicate significant issues with **control** (0.32) and **negative work** (120.8 J), suggesting a lack of controlled eccentric movement. The low damping ratio (\u03b6 = 0.015) further confirms this, pointing to an inability to effectively decelerate the weight, likely resulting in a rapid, uncontrolled lowering phase. While the concentric phase shows good smoothness, the overall control deficit is the primary concern for this exercise from this angle.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00014 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nConcentric work: 77.1 J | Eccentric work: 120.8 J\nMechanical efficiency: 56.7% | Peak power: 442.7 W",
+    "output": "Mechanical efficiency of 56.7% is needs improvement. The athlete generated 77.1 J concentrically and absorbed 120.8 J eccentrically, peaking at 442.7 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00014 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDominant frequency: 0.154 Hz (slow tempo)\nOscillations: 10 | Wave count: 7",
+    "output": "The Overhead Press runs at 0.154 Hz (slow tempo). 7 movement phases were detected across 10 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00014 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDamping ratio \u03b6: 0.015 | Control quality: fair\nControl score: 0.32 | Smoothness: 0.94",
+    "output": "Movement control is underdamped (slight oscillation \u2014 reduce momentum) (\u03b6 = 0.015). Control score: 0.32/1.00. Smoothness: 0.94/1.00. Recommend tempo training (3-1-3 cadence) to improve eccentric control.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00014 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nCamera: BACK",
+    "output": "## Overhead Press Form Report \u2014 Camera: BACK\n\n**Overall Grade: C** | Score: 0.60/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.94 |\n| Control    | 0.32 |\n| Efficiency | 0.57 |\n| Consistency| 0.57 |\n\n**Tempo:** 0.154 Hz (slow)\n**Efficiency:** 56.7% | **Peak Power:** 442.7 W\n\n**Assessment:** The provided metrics for the Overhead Press from the BACK view indicate significant issues with **control** (0.32) and **negative work** (120.8 J), suggesting a lack of controlled eccentric movement. The low damping ratio (\u03b6 = 0.015) further confirms this, pointing to an inability to effectively decelerate the weight, likely resulting in a rapid, uncontrolled lowering phase. While the concentric phase shows good smoothness, the overall control deficit is the primary concern for this exercise from this angle.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00015 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The BACK view for Overhead Press is not ideal for detailed biomechanical analysis, as it primarily shows shoulder symmetry and bar path from behind. The provided metrics, particularly the low \"Efficiency\" score (0.2% mechanical efficiency) and the highly variable velocities across detected wave segments (e.g., 5.195 m/s followed by 1.407 m/s), suggest significant issues with control and consistency, likely indicative of inefficient bar path or excessive body movement (like leaning back) to compensate, which cannot be directly assessed from this angle. The \"Control\" score of 1.00 seems contradictory to the low efficiency and variable velocities, suggesting the underlying kinematic data might not fully capture the movement quality from this limited perspective.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00015 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nConcentric work: 375.9 J | Eccentric work: 375.3 J\nMechanical efficiency: 0.2% | Peak power: 1885.1 W",
+    "output": "Mechanical efficiency of 0.2% is needs improvement. The athlete generated 375.9 J concentrically and absorbed 375.3 J eccentrically, peaking at 1885.1 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00015 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDominant frequency: 1.154 Hz (medium tempo)\nOscillations: 4 | Wave count: 4",
+    "output": "The Overhead Press runs at 1.154 Hz (medium tempo). 4 movement phases were detected across 4 rep cycles. Controlled medium-tempo cadence \u2014 ideal for muscle activation and joint loading.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00015 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00015 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nCamera: BACK",
+    "output": "## Overhead Press Form Report \u2014 Camera: BACK\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.00 |\n| Consistency| 0.53 |\n\n**Tempo:** 1.154 Hz (medium)\n**Efficiency:** 0.2% | **Peak Power:** 1885.1 W\n\n**Assessment:** The BACK view for Overhead Press is not ideal for detailed biomechanical analysis, as it primarily shows shoulder symmetry and bar path from behind. The provided metrics, particularly the low \"Efficiency\" score (0.2% mechanical efficiency) and the highly variable velocities across detected wave segments (e.g., 5.195 m/s followed by 1.407 m/s), suggest significant issues with control and consistency, likely indicative of inefficient bar path or excessive body movement (like leaning back) to compensate, which cannot be directly assessed from this angle. The \"Control\" score of 1.00 seems contradictory to the low efficiency and variable velocities, suggesting the underlying kinematic data might not fully capture the movement quality from this limited perspective.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00018 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The \"D\" grade and low efficiency score (23.6%) indicate significant issues with the overhead press from the back view. The high damping ratio (\u03b6 = 0.500) and low smoothness in the eccentric phase (0.79) suggest poor control during the lowering of the weight, likely contributing to the overall inefficiency. While control in the transition phase is high, the concentric phase smoothness (1.18) is only fair, implying the upward drive is not optimally efficient.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00018 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nConcentric work: 79.4 J | Eccentric work: 98.2 J\nMechanical efficiency: 23.6% | Peak power: 607.2 W",
+    "output": "Mechanical efficiency of 23.6% is needs improvement. The athlete generated 79.4 J concentrically and absorbed 98.2 J eccentrically, peaking at 607.2 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00018 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDominant frequency: 0.366 Hz (slow tempo)\nOscillations: 2 | Wave count: 3",
+    "output": "The Overhead Press runs at 0.366 Hz (slow tempo). 3 movement phases were detected across 2 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00018 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00018 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nCamera: BACK",
+    "output": "## Overhead Press Form Report \u2014 Camera: BACK\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.24 |\n| Consistency| 0.92 |\n\n**Tempo:** 0.366 Hz (slow)\n**Efficiency:** 23.6% | **Peak Power:** 607.2 W\n\n**Assessment:** The \"D\" grade and low efficiency score (23.6%) indicate significant issues with the overhead press from the back view. The high damping ratio (\u03b6 = 0.500) and low smoothness in the eccentric phase (0.79) suggest poor control during the lowering of the weight, likely contributing to the overall inefficiency. While control in the transition phase is high, the concentric phase smoothness (1.18) is only fair, implying the upward drive is not optimally efficient.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00020 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The provided metrics for Overhead Press from the BACK view indicate significant issues with movement efficiency and control, likely stemming from form deviations not directly captured by this angle. The low efficiency score (33.9%) and high negative work suggest the lifter is not controlling the descent properly, potentially dropping the weight rather than guiding it. While control is rated 1.00, this might be a misinterpretation by the algorithm due to the lack of a clear, controlled eccentric phase, as evidenced by the multiple, low-velocity eccentric segments with high smoothness values. From the back view, we cannot assess bar path, elbow lockout, or head movement, which are critical for OHP form and likely contributing to these poor wave physics metrics.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00020 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nConcentric work: 15.6 J | Eccentric work: 20.8 J\nMechanical efficiency: 33.9% | Peak power: 29.0 W",
+    "output": "Mechanical efficiency of 33.9% is needs improvement. The athlete generated 15.6 J concentrically and absorbed 20.8 J eccentrically, peaking at 29.0 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00020 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDominant frequency: 0.094 Hz (slow tempo)\nOscillations: 17 | Wave count: 8",
+    "output": "The Overhead Press runs at 0.094 Hz (slow tempo). 8 movement phases were detected across 17 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00020 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00020 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nCamera: BACK",
+    "output": "## Overhead Press Form Report \u2014 Camera: BACK\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.34 |\n| Consistency| 0.57 |\n\n**Tempo:** 0.094 Hz (slow)\n**Efficiency:** 33.9% | **Peak Power:** 29.0 W\n\n**Assessment:** The provided metrics for Overhead Press from the BACK view indicate significant issues with movement efficiency and control, likely stemming from form deviations not directly captured by this angle. The low efficiency score (33.9%) and high negative work suggest the lifter is not controlling the descent properly, potentially dropping the weight rather than guiding it. While control is rated 1.00, this might be a misinterpretation by the algorithm due to the lack of a clear, controlled eccentric phase, as evidenced by the multiple, low-velocity eccentric segments with high smoothness values. From the back view, we cannot assess bar path, elbow lockout, or head movement, which are critical for OHP form and likely contributing to these poor wave physics metrics.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00036 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nWave quality grade: C | Overall score: 0.61\nError timestamps: none",
+    "output": "The \"arm_Trajectory\" from the BACK view primarily tracks elbow and shoulder Y-position. The high smoothness (1.00) and consistency (0.71) scores suggest symmetrical movement of the arms and shoulders. However, the low control (0.30) and damping ratio (\u03b6 = 0.000) indicate a lack of controlled deceleration and potential for jerky movements, likely due to the absence of significant negative work (21.1 J) and a low mechanical efficiency (39.1%). This suggests the press is likely being driven by momentum rather than controlled muscle engagement, especially during the eccentric phase.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00036 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nConcentric work: 34.7 J | Eccentric work: 21.1 J\nMechanical efficiency: 39.1% | Peak power: 110.9 W",
+    "output": "Mechanical efficiency of 39.1% is needs improvement. The athlete generated 34.7 J concentrically and absorbed 21.1 J eccentrically, peaking at 110.9 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00036 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDominant frequency: 0.326 Hz (slow tempo)\nOscillations: 4 | Wave count: 2",
+    "output": "The Overhead Press runs at 0.326 Hz (slow tempo). 2 movement phases were detected across 4 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00036 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDamping ratio \u03b6: 0.000 | Control quality: fair\nControl score: 0.30 | Smoothness: 1.00",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.000). Control score: 0.30/1.00. Smoothness: 1.00/1.00. Recommend tempo training (3-1-3 cadence) to improve eccentric control.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00036 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nCamera: BACK",
+    "output": "## Overhead Press Form Report \u2014 Camera: BACK\n\n**Overall Grade: C** | Score: 0.61/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 1.00 |\n| Control    | 0.30 |\n| Efficiency | 0.39 |\n| Consistency| 0.71 |\n\n**Tempo:** 0.326 Hz (slow)\n**Efficiency:** 39.1% | **Peak Power:** 110.9 W\n\n**Assessment:** The \"arm_Trajectory\" from the BACK view primarily tracks elbow and shoulder Y-position. The high smoothness (1.00) and consistency (0.71) scores suggest symmetrical movement of the arms and shoulders. However, the low control (0.30) and damping ratio (\u03b6 = 0.000) indicate a lack of controlled deceleration and potential for jerky movements, likely due to the absence of significant negative work (21.1 J) and a low mechanical efficiency (39.1%). This suggests the press is likely being driven by momentum rather than controlled muscle engagement, especially during the eccentric phase.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00041 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nWave quality grade: B | Overall score: 0.72\nError timestamps: none",
+    "output": "The BACK view for Overhead Press is not ideal for detailed biomechanical analysis, as critical joint angles and bar path are not clearly visible. However, the provided metrics suggest a potential issue with control and efficiency, indicated by the low scores (0.30 and 0.32 respectively) and the high negative work relative to positive work (54.1 J vs 41.0 J). The very low damping ratio (\u03b6 = 0.000) points to a lack of controlled deceleration, likely contributing to the \"fair\" control quality and the presence of multiple, potentially uncontrolled, eccentric phases.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00041 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nConcentric work: 41.0 J | Eccentric work: 54.1 J\nMechanical efficiency: 32.0% | Peak power: 164.0 W",
+    "output": "Mechanical efficiency of 32.0% is needs improvement. The athlete generated 41.0 J concentrically and absorbed 54.1 J eccentrically, peaking at 164.0 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00041 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDominant frequency: 0.180 Hz (slow tempo)\nOscillations: 9 | Wave count: 5",
+    "output": "The Overhead Press runs at 0.180 Hz (slow tempo). 5 movement phases were detected across 9 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00041 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDamping ratio \u03b6: 0.000 | Control quality: fair\nControl score: 0.30 | Smoothness: 1.38",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.000). Control score: 0.30/1.00. Smoothness: 1.38/1.00. Recommend tempo training (3-1-3 cadence) to improve eccentric control.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00041 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nCamera: BACK",
+    "output": "## Overhead Press Form Report \u2014 Camera: BACK\n\n**Overall Grade: B** | Score: 0.72/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 1.38 |\n| Control    | 0.30 |\n| Efficiency | 0.32 |\n| Consistency| 0.78 |\n\n**Tempo:** 0.180 Hz (slow)\n**Efficiency:** 32.0% | **Peak Power:** 164.0 W\n\n**Assessment:** The BACK view for Overhead Press is not ideal for detailed biomechanical analysis, as critical joint angles and bar path are not clearly visible. However, the provided metrics suggest a potential issue with control and efficiency, indicated by the low scores (0.30 and 0.32 respectively) and the high negative work relative to positive work (54.1 J vs 41.0 J). The very low damping ratio (\u03b6 = 0.000) points to a lack of controlled deceleration, likely contributing to the \"fair\" control quality and the presence of multiple, potentially uncontrolled, eccentric phases.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00043 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The D grade and low efficiency score (18.5%) suggest significant form issues during the overhead press from the back view. The detected wave segments indicate poor control and consistency, particularly in the eccentric phases and the transition to concentric. This likely points to an inability to maintain a stable bar path and potentially asymmetric pressing, which are critical for an effective overhead press.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00043 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nConcentric work: 83.8 J | Eccentric work: 99.3 J\nMechanical efficiency: 18.5% | Peak power: 430.9 W",
+    "output": "Mechanical efficiency of 18.5% is needs improvement. The athlete generated 83.8 J concentrically and absorbed 99.3 J eccentrically, peaking at 430.9 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00043 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDominant frequency: 0.122 Hz (slow tempo)\nOscillations: 10 | Wave count: 6",
+    "output": "The Overhead Press runs at 0.122 Hz (slow tempo). 6 movement phases were detected across 10 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00043 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00043 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nCamera: BACK",
+    "output": "## Overhead Press Form Report \u2014 Camera: BACK\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.18 |\n| Consistency| 0.29 |\n\n**Tempo:** 0.122 Hz (slow)\n**Efficiency:** 18.5% | **Peak Power:** 430.9 W\n\n**Assessment:** The D grade and low efficiency score (18.5%) suggest significant form issues during the overhead press from the back view. The detected wave segments indicate poor control and consistency, particularly in the eccentric phases and the transition to concentric. This likely points to an inability to maintain a stable bar path and potentially asymmetric pressing, which are critical for an effective overhead press.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00046 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nWave quality grade: C | Overall score: 0.61\nError timestamps: none",
+    "output": "The \"arm_Trajectory\" from the back view primarily tracks the vertical movement of the elbows. A low \"Control\" score (0.30) and a damping ratio of 0.000 suggest poor control over the eccentric phase, likely indicating the arms are dropping too quickly rather than being actively lowered. The high smoothness in the \"Transition\" phase (9.04) is unusual and may point to a pause or a very slow movement between the eccentric and concentric phases, which is not ideal for an overhead press. The \"Mechanical efficiency\" of 42.9% is also quite low, reinforcing the idea that the movement is not being performed with optimal strength and control.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00046 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nConcentric work: 204.4 J | Eccentric work: 292.1 J\nMechanical efficiency: 42.9% | Peak power: 2615.6 W",
+    "output": "Mechanical efficiency of 42.9% is needs improvement. The athlete generated 204.4 J concentrically and absorbed 292.1 J eccentrically, peaking at 2615.6 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00046 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDominant frequency: 0.545 Hz (medium tempo)\nOscillations: 2 | Wave count: 3",
+    "output": "The Overhead Press runs at 0.545 Hz (medium tempo). 3 movement phases were detected across 2 rep cycles. Controlled medium-tempo cadence \u2014 ideal for muscle activation and joint loading.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00046 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDamping ratio \u03b6: 0.000 | Control quality: fair\nControl score: 0.30 | Smoothness: 1.00",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.000). Control score: 0.30/1.00. Smoothness: 1.00/1.00. Recommend tempo training (3-1-3 cadence) to improve eccentric control.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00046 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nCamera: BACK",
+    "output": "## Overhead Press Form Report \u2014 Camera: BACK\n\n**Overall Grade: C** | Score: 0.61/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 1.00 |\n| Control    | 0.30 |\n| Efficiency | 0.43 |\n| Consistency| 0.65 |\n\n**Tempo:** 0.545 Hz (medium)\n**Efficiency:** 42.9% | **Peak Power:** 2615.6 W\n\n**Assessment:** The \"arm_Trajectory\" from the back view primarily tracks the vertical movement of the elbows. A low \"Control\" score (0.30) and a damping ratio of 0.000 suggest poor control over the eccentric phase, likely indicating the arms are dropping too quickly rather than being actively lowered. The high smoothness in the \"Transition\" phase (9.04) is unusual and may point to a pause or a very slow movement between the eccentric and concentric phases, which is not ideal for an overhead press. The \"Mechanical efficiency\" of 42.9% is also quite low, reinforcing the idea that the movement is not being performed with optimal strength and control.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00050 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The provided metrics for the Overhead Press from the BACK view indicate significant inefficiencies and poor control, particularly evident in the low \"Smoothness\" (0.50) and \"Efficiency\" (0.18) scores. The high negative work (166.8 J) compared to positive work (141.8 J) suggests a lack of control during the eccentric phase, which is further supported by the \"fair\" damping ratio (\u03b6 = 0.500). From the back view, we would primarily look for symmetrical shoulder and elbow movement; the low efficiency and smoothness suggest potential issues like asymmetrical pressing or excessive torso movement, which are not directly measurable from this angle but are strongly implied by these metrics.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00050 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nConcentric work: 141.8 J | Eccentric work: 166.8 J\nMechanical efficiency: 17.6% | Peak power: 934.4 W",
+    "output": "Mechanical efficiency of 17.6% is needs improvement. The athlete generated 141.8 J concentrically and absorbed 166.8 J eccentrically, peaking at 934.4 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00050 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDominant frequency: 0.157 Hz (slow tempo)\nOscillations: 10 | Wave count: 4",
+    "output": "The Overhead Press runs at 0.157 Hz (slow tempo). 4 movement phases were detected across 10 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00050 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00050 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nCamera: BACK",
+    "output": "## Overhead Press Form Report \u2014 Camera: BACK\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.18 |\n| Consistency| 0.73 |\n\n**Tempo:** 0.157 Hz (slow)\n**Efficiency:** 17.6% | **Peak Power:** 934.4 W\n\n**Assessment:** The provided metrics for the Overhead Press from the BACK view indicate significant inefficiencies and poor control, particularly evident in the low \"Smoothness\" (0.50) and \"Efficiency\" (0.18) scores. The high negative work (166.8 J) compared to positive work (141.8 J) suggests a lack of control during the eccentric phase, which is further supported by the \"fair\" damping ratio (\u03b6 = 0.500). From the back view, we would primarily look for symmetrical shoulder and elbow movement; the low efficiency and smoothness suggest potential issues like asymmetrical pressing or excessive torso movement, which are not directly measurable from this angle but are strongly implied by these metrics.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00069 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The BACK view of an Overhead Press is not ideal for detailed form analysis, as it primarily shows symmetry and bar path from the front. However, the provided metrics suggest potential issues:\n\nThe \"D\" grade and low smoothness score (0.50) for the `arm_Trajectory` indicate a lack of control and efficiency, likely due to asymmetry or an uncontrolled descent. While control (1.00) and efficiency (0.87) metrics are decent, the low smoothness and consistency (0.59) point to an uneven bar path or inconsistent elbow drive, which would be more apparent from a FRONT or SIDE view. The high negative work suggests a poorly controlled eccentric phase.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00069 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nConcentric work: 165.5 J | Eccentric work: 309.6 J\nMechanical efficiency: 87.1% | Peak power: 3102.3 W",
+    "output": "Mechanical efficiency of 87.1% is excellent. The athlete generated 165.5 J concentrically and absorbed 309.6 J eccentrically, peaking at 3102.3 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00069 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDominant frequency: 0.345 Hz (slow tempo)\nOscillations: 5 | Wave count: 4",
+    "output": "The Overhead Press runs at 0.345 Hz (slow tempo). 4 movement phases were detected across 5 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00069 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00069 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nCamera: BACK",
+    "output": "## Overhead Press Form Report \u2014 Camera: BACK\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.87 |\n| Consistency| 0.59 |\n\n**Tempo:** 0.345 Hz (slow)\n**Efficiency:** 87.1% | **Peak Power:** 3102.3 W\n\n**Assessment:** The BACK view of an Overhead Press is not ideal for detailed form analysis, as it primarily shows symmetry and bar path from the front. However, the provided metrics suggest potential issues:\n\nThe \"D\" grade and low smoothness score (0.50) for the `arm_Trajectory` indicate a lack of control and efficiency, likely due to asymmetry or an uncontrolled descent. While control (1.00) and efficiency (0.87) metrics are decent, the low smoothness and consistency (0.59) point to an uneven bar path or inconsistent elbow drive, which would be more apparent from a FRONT or SIDE view. The high negative work suggests a poorly controlled eccentric phase.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00087 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The BACK view for Overhead Press is not ideal for detailed form analysis, as it primarily shows symmetry and bar path from behind. The extremely low mechanical efficiency (3.7%) and high positive/negative work suggest significant energy loss, likely due to inefficient bar path or excessive body movement not captured from this angle. The \"fair\" control quality and low smoothness in the transition and eccentric phases, despite good overall control and consistency, point to potential issues like bar tilt or uneven shoulder drive that are not fully visible from the back.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00087 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nConcentric work: 129.7 J | Eccentric work: 134.5 J\nMechanical efficiency: 3.7% | Peak power: 694.2 W",
+    "output": "Mechanical efficiency of 3.7% is needs improvement. The athlete generated 129.7 J concentrically and absorbed 134.5 J eccentrically, peaking at 694.2 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00087 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDominant frequency: 0.151 Hz (slow tempo)\nOscillations: 11 | Wave count: 3",
+    "output": "The Overhead Press runs at 0.151 Hz (slow tempo). 3 movement phases were detected across 11 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00087 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00087 | Exercise: Overhead Press | Camera: BACK | Performer: Non-expert\nCamera: BACK",
+    "output": "## Overhead Press Form Report \u2014 Camera: BACK\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.04 |\n| Consistency| 0.74 |\n\n**Tempo:** 0.151 Hz (slow)\n**Efficiency:** 3.7% | **Peak Power:** 694.2 W\n\n**Assessment:** The BACK view for Overhead Press is not ideal for detailed form analysis, as it primarily shows symmetry and bar path from behind. The extremely low mechanical efficiency (3.7%) and high positive/negative work suggest significant energy loss, likely due to inefficient bar path or excessive body movement not captured from this angle. The \"fair\" control quality and low smoothness in the transition and eccentric phases, despite good overall control and consistency, point to potential issues like bar tilt or uneven shoulder drive that are not fully visible from the back.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00003 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The `bar_path_trajectory` shows extremely low efficiency (0.4%) and poor smoothness (0.50) in the concentric phase, indicating significant deviations from a controlled, vertical bar path. The high negative work suggests the lifter is fighting gravity excessively, likely due to poor setup or bar path, rather than a controlled eccentric. The damping ratio of 0.5 indicates fair control, but the overall metrics point to a highly inefficient and potentially risky lift.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00003 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nConcentric work: 248.9 J | Eccentric work: 249.9 J\nMechanical efficiency: 0.4% | Peak power: 1128.9 W",
+    "output": "Mechanical efficiency of 0.4% is needs improvement. The athlete generated 248.9 J concentrically and absorbed 249.9 J eccentrically, peaking at 1128.9 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00003 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDominant frequency: 0.370 Hz (slow tempo)\nOscillations: 9 | Wave count: 5",
+    "output": "The Overhead Press runs at 0.370 Hz (slow tempo). 5 movement phases were detected across 9 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00003 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00003 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nCamera: SIDE",
+    "output": "## Overhead Press Form Report \u2014 Camera: SIDE\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.00 |\n| Consistency| 0.49 |\n\n**Tempo:** 0.370 Hz (slow)\n**Efficiency:** 0.4% | **Peak Power:** 1128.9 W\n\n**Assessment:** The `bar_path_trajectory` shows extremely low efficiency (0.4%) and poor smoothness (0.50) in the concentric phase, indicating significant deviations from a controlled, vertical bar path. The high negative work suggests the lifter is fighting gravity excessively, likely due to poor setup or bar path, rather than a controlled eccentric. The damping ratio of 0.5 indicates fair control, but the overall metrics point to a highly inefficient and potentially risky lift.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00012 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nWave quality grade: C | Overall score: 0.66\nError timestamps: none",
+    "output": "The `bar_path_trajectory` analysis from the SIDE view indicates a **mechanical efficiency of 0.0%**, suggesting the bar path was not vertical and likely drifted significantly forward or backward, requiring excessive work to correct. The **damping ratio of 0.000** and **control quality rated as \"fair\"** further support this, pointing to a lack of controlled, vertical bar movement. While the **smoothness scores are mixed**, the low efficiency and control metrics strongly suggest deviations from correct overhead press form, specifically a non-vertical bar path and potential trunk lean or hyperextension.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00012 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nConcentric work: 250.4 J | Eccentric work: 250.4 J\nMechanical efficiency: 0.0% | Peak power: 1168.9 W",
+    "output": "Mechanical efficiency of 0.0% is needs improvement. The athlete generated 250.4 J concentrically and absorbed 250.4 J eccentrically, peaking at 1168.9 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00012 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDominant frequency: 0.480 Hz (slow tempo)\nOscillations: 8 | Wave count: 4",
+    "output": "The Overhead Press runs at 0.480 Hz (slow tempo). 4 movement phases were detected across 8 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00012 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDamping ratio \u03b6: 0.000 | Control quality: fair\nControl score: 0.30 | Smoothness: 1.31",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.000). Control score: 0.30/1.00. Smoothness: 1.31/1.00. Recommend tempo training (3-1-3 cadence) to improve eccentric control.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00012 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nCamera: SIDE",
+    "output": "## Overhead Press Form Report \u2014 Camera: SIDE\n\n**Overall Grade: C** | Score: 0.66/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 1.31 |\n| Control    | 0.30 |\n| Efficiency | 0.00 |\n| Consistency| 0.88 |\n\n**Tempo:** 0.480 Hz (slow)\n**Efficiency:** 0.0% | **Peak Power:** 1168.9 W\n\n**Assessment:** The `bar_path_trajectory` analysis from the SIDE view indicates a **mechanical efficiency of 0.0%**, suggesting the bar path was not vertical and likely drifted significantly forward or backward, requiring excessive work to correct. The **damping ratio of 0.000** and **control quality rated as \"fair\"** further support this, pointing to a lack of controlled, vertical bar movement. While the **smoothness scores are mixed**, the low efficiency and control metrics strongly suggest deviations from correct overhead press form, specifically a non-vertical bar path and potential trunk lean or hyperextension.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00016 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The `bar_path_trajectory` shows a low efficiency score (0.39) and a high negative work output (136.8 J), indicating the bar path was likely not vertical and control was poor during the eccentric phase (smoothness=0.61). The damping ratio of 0.500 suggests fair control, but the overall grade of 'D' confirms significant deviations from optimal form, likely due to excessive back lean or an inefficient bar path from the side view.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00016 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nConcentric work: 98.6 J | Eccentric work: 136.8 J\nMechanical efficiency: 38.8% | Peak power: 707.2 W",
+    "output": "Mechanical efficiency of 38.8% is needs improvement. The athlete generated 98.6 J concentrically and absorbed 136.8 J eccentrically, peaking at 707.2 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00016 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDominant frequency: 0.124 Hz (slow tempo)\nOscillations: 14 | Wave count: 5",
+    "output": "The Overhead Press runs at 0.124 Hz (slow tempo). 5 movement phases were detected across 14 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00016 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00016 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nCamera: SIDE",
+    "output": "## Overhead Press Form Report \u2014 Camera: SIDE\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.39 |\n| Consistency| 0.52 |\n\n**Tempo:** 0.124 Hz (slow)\n**Efficiency:** 38.8% | **Peak Power:** 707.2 W\n\n**Assessment:** The `bar_path_trajectory` shows a low efficiency score (0.39) and a high negative work output (136.8 J), indicating the bar path was likely not vertical and control was poor during the eccentric phase (smoothness=0.61). The damping ratio of 0.500 suggests fair control, but the overall grade of 'D' confirms significant deviations from optimal form, likely due to excessive back lean or an inefficient bar path from the side view.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00029 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The low mechanical efficiency (3.2%) and high negative work suggest the bar path was inefficient, likely drifting forward or not moving in a straight vertical line. The \"fair\" control quality and detected \"eccentric\" segments with low smoothness indicate a lack of controlled descent and potential for back hyperextension, which is a key deviation for SIDE view OHP.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00029 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nConcentric work: 72.7 J | Eccentric work: 75.0 J\nMechanical efficiency: 3.2% | Peak power: 375.8 W",
+    "output": "Mechanical efficiency of 3.2% is needs improvement. The athlete generated 72.7 J concentrically and absorbed 75.0 J eccentrically, peaking at 375.8 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00029 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDominant frequency: 0.135 Hz (slow tempo)\nOscillations: 10 | Wave count: 7",
+    "output": "The Overhead Press runs at 0.135 Hz (slow tempo). 7 movement phases were detected across 10 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00029 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00029 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nCamera: SIDE",
+    "output": "## Overhead Press Form Report \u2014 Camera: SIDE\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.03 |\n| Consistency| 0.49 |\n\n**Tempo:** 0.135 Hz (slow)\n**Efficiency:** 3.2% | **Peak Power:** 375.8 W\n\n**Assessment:** The low mechanical efficiency (3.2%) and high negative work suggest the bar path was inefficient, likely drifting forward or not moving in a straight vertical line. The \"fair\" control quality and detected \"eccentric\" segments with low smoothness indicate a lack of controlled descent and potential for back hyperextension, which is a key deviation for SIDE view OHP.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00046 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The low mechanical efficiency (11.2%) and poor smoothness (0.50) during the concentric phase of the overhead press, despite good control and consistency, indicate significant inefficiencies. The high positive and negative work suggest the bar path was likely not vertical, requiring excessive force to correct its trajectory, which is a common deviation from the SIDE view.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00046 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nConcentric work: 153.9 J | Eccentric work: 136.7 J\nMechanical efficiency: 11.2% | Peak power: 468.9 W",
+    "output": "Mechanical efficiency of 11.2% is needs improvement. The athlete generated 153.9 J concentrically and absorbed 136.7 J eccentrically, peaking at 468.9 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00046 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDominant frequency: 0.233 Hz (slow tempo)\nOscillations: 6 | Wave count: 4",
+    "output": "The Overhead Press runs at 0.233 Hz (slow tempo). 4 movement phases were detected across 6 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00046 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00046 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nCamera: SIDE",
+    "output": "## Overhead Press Form Report \u2014 Camera: SIDE\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.11 |\n| Consistency| 0.96 |\n\n**Tempo:** 0.233 Hz (slow)\n**Efficiency:** 11.2% | **Peak Power:** 468.9 W\n\n**Assessment:** The low mechanical efficiency (11.2%) and poor smoothness (0.50) during the concentric phase of the overhead press, despite good control and consistency, indicate significant inefficiencies. The high positive and negative work suggest the bar path was likely not vertical, requiring excessive force to correct its trajectory, which is a common deviation from the SIDE view.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00096 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The \"D\" grade and low mechanical efficiency (26.1%) indicate significant issues with the overhead press from the side view. The high negative work suggests the bar is being lowered with poor control, and the low efficiency points to excessive energy expenditure, likely due to inefficient bar path or compensatory movements like back hyperextension, which are critical to monitor from this angle.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00096 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nConcentric work: 80.4 J | Eccentric work: 101.4 J\nMechanical efficiency: 26.1% | Peak power: 603.1 W",
+    "output": "Mechanical efficiency of 26.1% is needs improvement. The athlete generated 80.4 J concentrically and absorbed 101.4 J eccentrically, peaking at 603.1 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00096 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDominant frequency: 0.278 Hz (slow tempo)\nOscillations: 5 | Wave count: 2",
+    "output": "The Overhead Press runs at 0.278 Hz (slow tempo). 2 movement phases were detected across 5 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00096 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00096 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nCamera: SIDE",
+    "output": "## Overhead Press Form Report \u2014 Camera: SIDE\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.26 |\n| Consistency| 1.00 |\n\n**Tempo:** 0.278 Hz (slow)\n**Efficiency:** 26.1% | **Peak Power:** 603.1 W\n\n**Assessment:** The \"D\" grade and low mechanical efficiency (26.1%) indicate significant issues with the overhead press from the side view. The high negative work suggests the bar is being lowered with poor control, and the low efficiency points to excessive energy expenditure, likely due to inefficient bar path or compensatory movements like back hyperextension, which are critical to monitor from this angle.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00097 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The low mechanical efficiency (9.7%) and poor smoothness scores (0.50) for the `bar_path_trajectory` indicate significant issues with control and efficiency during the overhead press. The multiple, distinct eccentric segments suggest a lack of smooth deceleration, and the high positive work relative to negative work implies the lifter is struggling to drive the weight upwards effectively, likely due to poor bar path or incomplete lockout.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00097 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nConcentric work: 51.5 J | Eccentric work: 56.4 J\nMechanical efficiency: 9.7% | Peak power: 206.5 W",
+    "output": "Mechanical efficiency of 9.7% is needs improvement. The athlete generated 51.5 J concentrically and absorbed 56.4 J eccentrically, peaking at 206.5 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00097 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDominant frequency: 0.309 Hz (slow tempo)\nOscillations: 5 | Wave count: 3",
+    "output": "The Overhead Press runs at 0.309 Hz (slow tempo). 3 movement phases were detected across 5 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00097 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00097 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nCamera: SIDE",
+    "output": "## Overhead Press Form Report \u2014 Camera: SIDE\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.10 |\n| Consistency| 0.60 |\n\n**Tempo:** 0.309 Hz (slow)\n**Efficiency:** 9.7% | **Peak Power:** 206.5 W\n\n**Assessment:** The low mechanical efficiency (9.7%) and poor smoothness scores (0.50) for the `bar_path_trajectory` indicate significant issues with control and efficiency during the overhead press. The multiple, distinct eccentric segments suggest a lack of smooth deceleration, and the high positive work relative to negative work implies the lifter is struggling to drive the weight upwards effectively, likely due to poor bar path or incomplete lockout.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00102 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nWave quality grade: C | Overall score: 0.65\nError timestamps: none",
+    "output": "The low damping ratio (\u03b6 = 0.038) and fair control quality indicate a lack of stability and control during the overhead press, likely due to the bar path deviating from a straight vertical line. The high positive work and mechanical efficiency suggest good power output, but the low control score points to potential form breakdown, such as excessive trunk lean or incomplete lockout, which should be confirmed by analyzing the `back_trajectory` and `arm_trajectory` respectively.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00102 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nConcentric work: 74.4 J | Eccentric work: 19.7 J\nMechanical efficiency: 73.5% | Peak power: 343.4 W",
+    "output": "Mechanical efficiency of 73.5% is good. The athlete generated 74.4 J concentrically and absorbed 19.7 J eccentrically, peaking at 343.4 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00102 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDominant frequency: 0.231 Hz (slow tempo)\nOscillations: 7 | Wave count: 4",
+    "output": "The Overhead Press runs at 0.231 Hz (slow tempo). 4 movement phases were detected across 7 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00102 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDamping ratio \u03b6: 0.038 | Control quality: fair\nControl score: 0.34 | Smoothness: 0.80",
+    "output": "Movement control is underdamped (slight oscillation \u2014 reduce momentum) (\u03b6 = 0.038). Control score: 0.34/1.00. Smoothness: 0.80/1.00. Recommend tempo training (3-1-3 cadence) to improve eccentric control.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00102 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nCamera: SIDE",
+    "output": "## Overhead Press Form Report \u2014 Camera: SIDE\n\n**Overall Grade: C** | Score: 0.65/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.80 |\n| Control    | 0.34 |\n| Efficiency | 0.74 |\n| Consistency| 0.79 |\n\n**Tempo:** 0.231 Hz (slow)\n**Efficiency:** 73.5% | **Peak Power:** 343.4 W\n\n**Assessment:** The low damping ratio (\u03b6 = 0.038) and fair control quality indicate a lack of stability and control during the overhead press, likely due to the bar path deviating from a straight vertical line. The high positive work and mechanical efficiency suggest good power output, but the low control score points to potential form breakdown, such as excessive trunk lean or incomplete lockout, which should be confirmed by analyzing the `back_trajectory` and `arm_trajectory` respectively.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00104 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The `bar_path_trajectory` shows significant inefficiency (0.24) and poor smoothness (average 1.95, with a peak of 6.28), indicating the bar is not moving in a straight vertical line. The low mechanical efficiency (23.7%) further suggests the performer is using excessive effort to move the bar, likely due to an unstable or inefficient bar path, which is a critical deviation for the SIDE view OHP.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00104 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nConcentric work: 29.4 J | Eccentric work: 36.3 J\nMechanical efficiency: 23.7% | Peak power: 72.0 W",
+    "output": "Mechanical efficiency of 23.7% is needs improvement. The athlete generated 29.4 J concentrically and absorbed 36.3 J eccentrically, peaking at 72.0 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00104 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDominant frequency: 0.125 Hz (slow tempo)\nOscillations: 11 | Wave count: 9",
+    "output": "The Overhead Press runs at 0.125 Hz (slow tempo). 9 movement phases were detected across 11 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00104 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00104 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nCamera: SIDE",
+    "output": "## Overhead Press Form Report \u2014 Camera: SIDE\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.24 |\n| Consistency| 0.61 |\n\n**Tempo:** 0.125 Hz (slow)\n**Efficiency:** 23.7% | **Peak Power:** 72.0 W\n\n**Assessment:** The `bar_path_trajectory` shows significant inefficiency (0.24) and poor smoothness (average 1.95, with a peak of 6.28), indicating the bar is not moving in a straight vertical line. The low mechanical efficiency (23.7%) further suggests the performer is using excessive effort to move the bar, likely due to an unstable or inefficient bar path, which is a critical deviation for the SIDE view OHP.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00107 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The `bar_path_trajectory` shows excellent control and efficiency, indicating the bar moved in a relatively straight vertical line with minimal extraneous motion. The high negative work suggests a controlled eccentric phase, and the low positive work combined with 100% mechanical efficiency is unusual and likely an artifact of the metric calculation, as some positive work is always required to lift the weight. The damping ratio of 0.5 indicates a well-damped movement, but the very high smoothness scores in the transition phases suggest potential over-smoothing or an unusually slow, deliberate movement rather than a typical press.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00107 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nConcentric work: 88.7 J | Eccentric work: 191.6 J\nMechanical efficiency: 100.0% | Peak power: 2155.7 W",
+    "output": "Mechanical efficiency of 100.0% is excellent. The athlete generated 88.7 J concentrically and absorbed 191.6 J eccentrically, peaking at 2155.7 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00107 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDominant frequency: 0.181 Hz (slow tempo)\nOscillations: 10 | Wave count: 5",
+    "output": "The Overhead Press runs at 0.181 Hz (slow tempo). 5 movement phases were detected across 10 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00107 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00107 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nCamera: SIDE",
+    "output": "## Overhead Press Form Report \u2014 Camera: SIDE\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 1.00 |\n| Consistency| 0.89 |\n\n**Tempo:** 0.181 Hz (slow)\n**Efficiency:** 100.0% | **Peak Power:** 2155.7 W\n\n**Assessment:** The `bar_path_trajectory` shows excellent control and efficiency, indicating the bar moved in a relatively straight vertical line with minimal extraneous motion. The high negative work suggests a controlled eccentric phase, and the low positive work combined with 100% mechanical efficiency is unusual and likely an artifact of the metric calculation, as some positive work is always required to lift the weight. The damping ratio of 0.5 indicates a well-damped movement, but the very high smoothness scores in the transition phases suggest potential over-smoothing or an unusually slow, deliberate movement rather than a typical press.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00110 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nWave quality grade: C | Overall score: 0.62\nError timestamps: none",
+    "output": "The low mechanical efficiency (24.4%) and poor control score (0.30) indicate significant issues with the overhead press. The damping ratio of 0.000 suggests minimal control during the eccentric phase, likely leading to the bar dropping rather than being guided down. The high smoothness score of 1.00 for the eccentric phase is misleading given the lack of control, and the concentric phase smoothness (1.97) is also concerningly high, pointing to jerky, uncontrolled movements.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00110 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nConcentric work: 81.6 J | Eccentric work: 61.7 J\nMechanical efficiency: 24.4% | Peak power: 237.1 W",
+    "output": "Mechanical efficiency of 24.4% is needs improvement. The athlete generated 81.6 J concentrically and absorbed 61.7 J eccentrically, peaking at 237.1 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00110 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDominant frequency: 0.566 Hz (medium tempo)\nOscillations: 2 | Wave count: 2",
+    "output": "The Overhead Press runs at 0.566 Hz (medium tempo). 2 movement phases were detected across 2 rep cycles. Controlled medium-tempo cadence \u2014 ideal for muscle activation and joint loading.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00110 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDamping ratio \u03b6: 0.000 | Control quality: fair\nControl score: 0.30 | Smoothness: 1.00",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.000). Control score: 0.30/1.00. Smoothness: 1.00/1.00. Recommend tempo training (3-1-3 cadence) to improve eccentric control.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00110 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nCamera: SIDE",
+    "output": "## Overhead Press Form Report \u2014 Camera: SIDE\n\n**Overall Grade: C** | Score: 0.62/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 1.00 |\n| Control    | 0.30 |\n| Efficiency | 0.24 |\n| Consistency| 0.93 |\n\n**Tempo:** 0.566 Hz (medium)\n**Efficiency:** 24.4% | **Peak Power:** 237.1 W\n\n**Assessment:** The low mechanical efficiency (24.4%) and poor control score (0.30) indicate significant issues with the overhead press. The damping ratio of 0.000 suggests minimal control during the eccentric phase, likely leading to the bar dropping rather than being guided down. The high smoothness score of 1.00 for the eccentric phase is misleading given the lack of control, and the concentric phase smoothness (1.97) is also concerningly high, pointing to jerky, uncontrolled movements.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00124 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The low mechanical efficiency (16.6%) and poor smoothness (0.39) during the eccentric phase indicate significant issues with bar path control. The damping ratio of 0.500 suggests a fair but not optimal level of control, likely contributing to the inefficient movement. The bar path trajectory was likely not a straight vertical line, leading to excessive positive and negative work.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00124 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nConcentric work: 557.0 J | Eccentric work: 649.4 J\nMechanical efficiency: 16.6% | Peak power: 3284.6 W",
+    "output": "Mechanical efficiency of 16.6% is needs improvement. The athlete generated 557.0 J concentrically and absorbed 649.4 J eccentrically, peaking at 3284.6 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00124 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDominant frequency: 0.441 Hz (medium tempo)\nOscillations: 4 | Wave count: 2",
+    "output": "The Overhead Press runs at 0.441 Hz (medium tempo). 2 movement phases were detected across 4 rep cycles. Controlled medium-tempo cadence \u2014 ideal for muscle activation and joint loading.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00124 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00124 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nCamera: SIDE",
+    "output": "## Overhead Press Form Report \u2014 Camera: SIDE\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.17 |\n| Consistency| 1.00 |\n\n**Tempo:** 0.441 Hz (medium)\n**Efficiency:** 16.6% | **Peak Power:** 3284.6 W\n\n**Assessment:** The low mechanical efficiency (16.6%) and poor smoothness (0.39) during the eccentric phase indicate significant issues with bar path control. The damping ratio of 0.500 suggests a fair but not optimal level of control, likely contributing to the inefficient movement. The bar path trajectory was likely not a straight vertical line, leading to excessive positive and negative work.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00135 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nWave quality grade: C | Overall score: 0.60\nError timestamps: none",
+    "output": "The `bar_path_trajectory` analysis from the SIDE view reveals significant issues with control and efficiency for this non-expert overhead press. The extremely low damping ratio (\u03b6 = 0.000) and fair control quality indicate a lack of smooth, controlled movement, likely due to the bar drifting forward or backward rather than moving in a straight vertical line. The low mechanical efficiency (8.5%) further suggests that a large portion of the positive work is being lost to inefficient movement patterns, rather than effectively driving the bar overhead.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00135 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nConcentric work: 60.3 J | Eccentric work: 55.1 J\nMechanical efficiency: 8.5% | Peak power: 170.3 W",
+    "output": "Mechanical efficiency of 8.5% is needs improvement. The athlete generated 60.3 J concentrically and absorbed 55.1 J eccentrically, peaking at 170.3 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00135 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDominant frequency: 0.152 Hz (slow tempo)\nOscillations: 11 | Wave count: 7",
+    "output": "The Overhead Press runs at 0.152 Hz (slow tempo). 7 movement phases were detected across 11 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00135 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDamping ratio \u03b6: 0.000 | Control quality: fair\nControl score: 0.30 | Smoothness: 1.24",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.000). Control score: 0.30/1.00. Smoothness: 1.24/1.00. Recommend tempo training (3-1-3 cadence) to improve eccentric control.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00135 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nCamera: SIDE",
+    "output": "## Overhead Press Form Report \u2014 Camera: SIDE\n\n**Overall Grade: C** | Score: 0.60/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 1.24 |\n| Control    | 0.30 |\n| Efficiency | 0.09 |\n| Consistency| 0.62 |\n\n**Tempo:** 0.152 Hz (slow)\n**Efficiency:** 8.5% | **Peak Power:** 170.3 W\n\n**Assessment:** The `bar_path_trajectory` analysis from the SIDE view reveals significant issues with control and efficiency for this non-expert overhead press. The extremely low damping ratio (\u03b6 = 0.000) and fair control quality indicate a lack of smooth, controlled movement, likely due to the bar drifting forward or backward rather than moving in a straight vertical line. The low mechanical efficiency (8.5%) further suggests that a large portion of the positive work is being lost to inefficient movement patterns, rather than effectively driving the bar overhead.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00144 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nWave quality grade: C | Overall score: 0.53\nError timestamps: none",
+    "output": "The low mechanical efficiency (2.0%) and fair control quality (\u03b6=0.061) indicate significant energy loss and poor movement control during the overhead press. The high eccentric velocity (2.654 m/s) coupled with low smoothness (0.52) suggests the weight is being lowered too quickly and with instability, leading to the poor control and efficiency.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00144 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nConcentric work: 121.6 J | Eccentric work: 119.2 J\nMechanical efficiency: 2.0% | Peak power: 594.5 W",
+    "output": "Mechanical efficiency of 2.0% is needs improvement. The athlete generated 121.6 J concentrically and absorbed 119.2 J eccentrically, peaking at 594.5 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00144 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDominant frequency: 0.517 Hz (medium tempo)\nOscillations: 4 | Wave count: 2",
+    "output": "The Overhead Press runs at 0.517 Hz (medium tempo). 2 movement phases were detected across 4 rep cycles. Controlled medium-tempo cadence \u2014 ideal for muscle activation and joint loading.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00144 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDamping ratio \u03b6: 0.061 | Control quality: fair\nControl score: 0.36 | Smoothness: 0.81",
+    "output": "Movement control is underdamped (slight oscillation \u2014 reduce momentum) (\u03b6 = 0.061). Control score: 0.36/1.00. Smoothness: 0.81/1.00. Recommend tempo training (3-1-3 cadence) to improve eccentric control.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00144 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nCamera: SIDE",
+    "output": "## Overhead Press Form Report \u2014 Camera: SIDE\n\n**Overall Grade: C** | Score: 0.53/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.81 |\n| Control    | 0.36 |\n| Efficiency | 0.02 |\n| Consistency| 0.89 |\n\n**Tempo:** 0.517 Hz (medium)\n**Efficiency:** 2.0% | **Peak Power:** 594.5 W\n\n**Assessment:** The low mechanical efficiency (2.0%) and fair control quality (\u03b6=0.061) indicate significant energy loss and poor movement control during the overhead press. The high eccentric velocity (2.654 m/s) coupled with low smoothness (0.52) suggests the weight is being lowered too quickly and with instability, leading to the poor control and efficiency.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00147 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nWave quality grade: C | Overall score: 0.55\nError timestamps: none",
+    "output": "The `bar_path_trajectory` shows a mechanical efficiency of 0.0%, indicating the bar did not move vertically as expected. The low control score (0.30) and damping ratio of 0.000 further suggest a lack of controlled movement, likely due to the bar not tracking vertically. This suggests the bar path was not straight, a critical deviation for overhead press from the side view.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00147 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nConcentric work: 33.7 J | Eccentric work: 33.7 J\nMechanical efficiency: 0.0% | Peak power: 98.1 W",
+    "output": "Mechanical efficiency of 0.0% is needs improvement. The athlete generated 33.7 J concentrically and absorbed 33.7 J eccentrically, peaking at 98.1 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00147 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDominant frequency: 0.330 Hz (slow tempo)\nOscillations: 5 | Wave count: 2",
+    "output": "The Overhead Press runs at 0.330 Hz (slow tempo). 2 movement phases were detected across 5 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00147 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDamping ratio \u03b6: 0.000 | Control quality: fair\nControl score: 0.30 | Smoothness: 1.00",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.000). Control score: 0.30/1.00. Smoothness: 1.00/1.00. Recommend tempo training (3-1-3 cadence) to improve eccentric control.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00147 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nCamera: SIDE",
+    "output": "## Overhead Press Form Report \u2014 Camera: SIDE\n\n**Overall Grade: C** | Score: 0.55/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 1.00 |\n| Control    | 0.30 |\n| Efficiency | 0.00 |\n| Consistency| 0.80 |\n\n**Tempo:** 0.330 Hz (slow)\n**Efficiency:** 0.0% | **Peak Power:** 98.1 W\n\n**Assessment:** The `bar_path_trajectory` shows a mechanical efficiency of 0.0%, indicating the bar did not move vertically as expected. The low control score (0.30) and damping ratio of 0.000 further suggest a lack of controlled movement, likely due to the bar not tracking vertically. This suggests the bar path was not straight, a critical deviation for overhead press from the side view.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00153 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nWave quality grade: D | Overall score: 0.50\nError timestamps: none",
+    "output": "The low mechanical efficiency (2.0%) and poor smoothness scores (0.50) for the `bar_path_trajectory` indicate significant issues with control and efficiency during the overhead press. The multiple \"Eccentric\" segments detected suggest a lack of smooth, continuous upward drive, likely due to the bar path drifting significantly from a vertical line, which is critical for this exercise from a side view. The \"fair\" control quality further supports that the bar path was not optimally controlled.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00153 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nConcentric work: 222.2 J | Eccentric work: 217.8 J\nMechanical efficiency: 2.0% | Peak power: 699.8 W",
+    "output": "Mechanical efficiency of 2.0% is needs improvement. The athlete generated 222.2 J concentrically and absorbed 217.8 J eccentrically, peaking at 699.8 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00153 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDominant frequency: 0.133 Hz (slow tempo)\nOscillations: 14 | Wave count: 5",
+    "output": "The Overhead Press runs at 0.133 Hz (slow tempo). 5 movement phases were detected across 14 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00153 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDamping ratio \u03b6: 0.500 | Control quality: fair\nControl score: 1.00 | Smoothness: 0.50",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.500). Control score: 1.00/1.00. Smoothness: 0.50/1.00. Form is mechanically sound \u2014 maintain under progressive load.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00153 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nCamera: SIDE",
+    "output": "## Overhead Press Form Report \u2014 Camera: SIDE\n\n**Overall Grade: D** | Score: 0.50/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 0.50 |\n| Control    | 1.00 |\n| Efficiency | 0.02 |\n| Consistency| 0.54 |\n\n**Tempo:** 0.133 Hz (slow)\n**Efficiency:** 2.0% | **Peak Power:** 699.8 W\n\n**Assessment:** The low mechanical efficiency (2.0%) and poor smoothness scores (0.50) for the `bar_path_trajectory` indicate significant issues with control and efficiency during the overhead press. The multiple \"Eccentric\" segments detected suggest a lack of smooth, continuous upward drive, likely due to the bar path drifting significantly from a vertical line, which is critical for this exercise from a side view. The \"fair\" control quality further supports that the bar path was not optimally controlled.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00158 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nWave quality grade: C | Overall score: 0.53\nError timestamps: none",
+    "output": "The `bar_path_trajectory` shows very low control (0.30) and extremely poor mechanical efficiency (0.8%), indicating significant form breakdown. The damping ratio of 0.001 suggests minimal control over the bar's movement, and the high smoothness value (5.41) in the final concentric phase points to a jerky, uncontrolled lockout. This suggests the bar is not moving in a controlled vertical line, likely drifting forward or backward, and the lifter is struggling to manage the weight effectively.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00158 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nConcentric work: 56.2 J | Eccentric work: 56.6 J\nMechanical efficiency: 0.8% | Peak power: 199.6 W",
+    "output": "Mechanical efficiency of 0.8% is needs improvement. The athlete generated 56.2 J concentrically and absorbed 56.6 J eccentrically, peaking at 199.6 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00158 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDominant frequency: 0.224 Hz (slow tempo)\nOscillations: 7 | Wave count: 3",
+    "output": "The Overhead Press runs at 0.224 Hz (slow tempo). 3 movement phases were detected across 7 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00158 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDamping ratio \u03b6: 0.001 | Control quality: fair\nControl score: 0.30 | Smoothness: 1.00",
+    "output": "Movement control is underdamped (slight oscillation \u2014 reduce momentum) (\u03b6 = 0.001). Control score: 0.30/1.00. Smoothness: 1.00/1.00. Recommend tempo training (3-1-3 cadence) to improve eccentric control.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00158 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nCamera: SIDE",
+    "output": "## Overhead Press Form Report \u2014 Camera: SIDE\n\n**Overall Grade: C** | Score: 0.53/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 1.00 |\n| Control    | 0.30 |\n| Efficiency | 0.01 |\n| Consistency| 0.69 |\n\n**Tempo:** 0.224 Hz (slow)\n**Efficiency:** 0.8% | **Peak Power:** 199.6 W\n\n**Assessment:** The `bar_path_trajectory` shows very low control (0.30) and extremely poor mechanical efficiency (0.8%), indicating significant form breakdown. The damping ratio of 0.001 suggests minimal control over the bar's movement, and the high smoothness value (5.41) in the final concentric phase points to a jerky, uncontrolled lockout. This suggests the bar is not moving in a controlled vertical line, likely drifting forward or backward, and the lifter is struggling to manage the weight effectively.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Analyze the exercise form in this Overhead Press clip and describe what the person is doing correctly.",
+    "input": "Video: clip_00159 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nWave quality grade: C | Overall score: 0.54\nError timestamps: none",
+    "output": "The `bar_path_trajectory` shows low control (0.30) and efficiency (0.23), indicating the bar did not move in a straight vertical line. The high negative work (53.7 J) compared to positive work (43.8 J) and low mechanical efficiency (22.7%) further confirms poor control, likely due to excessive backward lean or the bar drifting forward, as seen from the side. The damping ratio of 0.000 suggests a lack of controlled deceleration.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "What does the energy analysis reveal about this Overhead Press?",
+    "input": "Video: clip_00159 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nConcentric work: 43.8 J | Eccentric work: 53.7 J\nMechanical efficiency: 22.7% | Peak power: 281.4 W",
+    "output": "Mechanical efficiency of 22.7% is needs improvement. The athlete generated 43.8 J concentrically and absorbed 53.7 J eccentrically, peaking at 281.4 W. Power output is appropriate for the movement pattern.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Describe the tempo and rhythm of this Overhead Press based on wave analysis.",
+    "input": "Video: clip_00159 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDominant frequency: 0.224 Hz (slow tempo)\nOscillations: 6 | Wave count: 3",
+    "output": "The Overhead Press runs at 0.224 Hz (slow tempo). 3 movement phases were detected across 6 rep cycles. Very slow tempo indicates maximum time-under-tension training.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Assess the movement control quality in this Overhead Press.",
+    "input": "Video: clip_00159 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nDamping ratio \u03b6: 0.000 | Control quality: fair\nControl score: 0.30 | Smoothness: 1.00",
+    "output": "Movement control is overdamped (overly restricted \u2014 may indicate fatigue or bracing issues) (\u03b6 = 0.000). Control score: 0.30/1.00. Smoothness: 1.00/1.00. Recommend tempo training (3-1-3 cadence) to improve eccentric control.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  },
+  {
+    "instruction": "Give a full biomechanical form report for this Overhead Press clip.",
+    "input": "Video: clip_00159 | Exercise: Overhead Press | Camera: SIDE | Performer: Non-expert\nCamera: SIDE",
+    "output": "## Overhead Press Form Report \u2014 Camera: SIDE\n\n**Overall Grade: C** | Score: 0.54/1.00\n\n| Metric | Score |\n|---|---|\n| Smoothness | 1.00 |\n| Control    | 0.30 |\n| Efficiency | 0.23 |\n| Consistency| 0.50 |\n\n**Tempo:** 0.224 Hz (slow)\n**Efficiency:** 22.7% | **Peak Power:** 281.4 W\n\n**Assessment:** The `bar_path_trajectory` shows low control (0.30) and efficiency (0.23), indicating the bar did not move in a straight vertical line. The high negative work (53.7 J) compared to positive work (43.8 J) and low mechanical efficiency (22.7%) further confirms poor control, likely due to excessive backward lean or the bar drifting forward, as seen from the side. The damping ratio of 0.000 suggests a lack of controlled deceleration.",
+    "system": "You are FormWave, an expert AI biomechanics coach. You analyze exercise form by interpreting temporal waveform signals from joint trajectories. Provide concise, specific, actionable feedback grounded in motion physics."
+  }
+]
